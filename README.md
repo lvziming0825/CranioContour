@@ -30,7 +30,7 @@ The workflow supports morphological measurement and visualization. The associate
 
 ## Availability
 
-- **Available now:** project description and conceptual artwork.
+- **Available now:** project description and workflow overview.
 - **Planned after article publication:** source code, environment setup instructions, and an example workflow.
 - **Clinical data:** patient radiographs and study records are not included in this repository. Data requests should follow the associated article's data-availability statement.
 
