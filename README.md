@@ -22,9 +22,9 @@ Publication details and a formal citation will be added when available.
 
 | Stage | Purpose |
 | --- | --- |
-| **1 · Register** | Calibrate physical image scale and align serial cephalograms using a cranial base region, operator-guided initialization, and ECC refinement. |
-| **2 · Trace** | Annotate dental and lip contours, then resample and smooth them to obtain dense contour representations. |
-| **3 · Quantify** | Express contour relationships in millimeters within the reference coordinate system and visualize registered image-intensity differences with heatmaps. |
+| **1. Register** | Calibrate physical image scale and align serial cephalograms using a cranial base region, operator-guided initialization, and ECC refinement. |
+| **2. Trace** | Annotate dental and lip contours, then resample and smooth them to obtain dense contour representations. |
+| **3. Quantify** | Express contour relationships in millimeters within the reference coordinate system and visualize registered image-intensity differences with heatmaps. |
 
 The workflow supports morphological measurement and visualization. The associated study does not train an AI model or establish a treatment-prediction system. Image-intensity difference heatmaps are distinct from calibrated displacement measurements.
 
