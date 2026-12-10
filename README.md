@@ -4,7 +4,7 @@
 
 **Cranial base-referenced dense contour quantification of tooth–lip morphology on lateral cephalograms.**
 
-> **Code release pending.** This repository currently provides a project overview. The source code and example workflow will be made publicly available here after publication of the associated article.
+> **Code release pending.** The source code and example workflow will be made publicly available here after publication of the associated article.
 
 ## Overview
 
@@ -36,10 +36,7 @@ The workflow supports morphological measurement and visualization. The associate
 
 Installation and execution instructions will accompany the code release. There is currently no installable software package in this repository.
 
-## About the illustration
-
-The banner is an AI-generated conceptual illustration of registration, contour tracing, and quantification. It is not a patient image, a software screenshot, or a measured scientific result.
 
 ## Updates
 
-The code release and publication details will be announced in this repository. You can use GitHub's **Watch** feature to follow updates.
+The code release and publication details will be announced in this repository.
