@@ -14,8 +14,6 @@ The framework is described in the manuscript:
 
 *How Can Tooth–Lip Morphology Be Quantified on Lateral Cephalograms? A Cranial Base–Referenced Dense Contour Approach*
 
-Code conbributor Yang Lyu.
-
 Publication details and a formal citation will be added when available.
 
 ## Workflow
