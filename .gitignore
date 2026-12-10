@@ -1,0 +1,20 @@
+# Local environments and editor files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Credentials and local-only material
+.env
+.env.*
+!.env.example
+*.local.*
+private/
+data/
+outputs/
+*.dcm
+*.dicom
